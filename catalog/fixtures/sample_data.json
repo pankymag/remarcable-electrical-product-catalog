@@ -1,0 +1,554 @@
+[
+{
+  "model": "catalog.tag",
+  "pk": 1,
+  "fields": {
+    "created": "2026-12-30T00:28:04.808Z",
+    "updated": "2026-12-30T00:28:04.808Z",
+    "name": "Meter"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 2,
+  "fields": {
+    "created": "2026-12-30T00:28:13.992Z",
+    "updated": "2026-12-30T00:28:13.992Z",
+    "name": "Automation"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 3,
+  "fields": {
+    "created": "2026-12-30T00:28:21.077Z",
+    "updated": "2026-12-30T00:28:21.077Z",
+    "name": "Controls"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 4,
+  "fields": {
+    "created": "2026-12-30T00:28:29.293Z",
+    "updated": "2026-12-30T00:28:29.293Z",
+    "name": "Switches"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 5,
+  "fields": {
+    "created": "2026-12-30T00:28:36.506Z",
+    "updated": "2026-12-30T00:28:36.506Z",
+    "name": "Sensors"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 6,
+  "fields": {
+    "created": "2026-12-30T00:28:44.005Z",
+    "updated": "2026-12-30T00:28:44.005Z",
+    "name": "Industrial"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 7,
+  "fields": {
+    "created": "2026-12-30T00:28:52.103Z",
+    "updated": "2026-12-30T00:28:52.103Z",
+    "name": "Transducer"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 8,
+  "fields": {
+    "created": "2026-12-30T00:28:58.872Z",
+    "updated": "2026-12-30T00:28:58.872Z",
+    "name": "Lighting"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 9,
+  "fields": {
+    "created": "2026-12-30T00:29:08.249Z",
+    "updated": "2026-12-30T00:29:08.249Z",
+    "name": "Hazardous"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 10,
+  "fields": {
+    "created": "2026-12-30T00:29:16.471Z",
+    "updated": "2026-12-30T00:29:16.471Z",
+    "name": "Lamps"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 11,
+  "fields": {
+    "created": "2026-12-30T00:29:26.853Z",
+    "updated": "2026-12-30T00:29:26.853Z",
+    "name": "Signs"
+  }
+},
+{
+  "model": "catalog.tag",
+  "pk": 12,
+  "fields": {
+    "created": "2026-12-30T00:41:20.637Z",
+    "updated": "2026-12-30T00:41:20.637Z",
+    "name": "Decorative"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 1,
+  "fields": {
+    "created": "2026-12-30T00:30:28.803Z",
+    "updated": "2026-12-30T00:30:28.803Z",
+    "name": "Meter Sockets and Enclosures"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 2,
+  "fields": {
+    "created": "2026-12-30T00:30:35.958Z",
+    "updated": "2026-12-30T00:30:35.958Z",
+    "name": "Electric Meter Modules"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 3,
+  "fields": {
+    "created": "2026-12-30T00:30:43.517Z",
+    "updated": "2026-12-30T00:30:43.517Z",
+    "name": "Toggle Switches"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 4,
+  "fields": {
+    "created": "2026-12-30T00:30:50.638Z",
+    "updated": "2026-12-30T00:30:50.638Z",
+    "name": "Vacuum Switches and Sensors"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 5,
+  "fields": {
+    "created": "2026-12-30T00:30:57.543Z",
+    "updated": "2026-12-30T00:30:57.543Z",
+    "name": "Decorative Lighting"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 6,
+  "fields": {
+    "created": "2026-12-30T00:31:04.105Z",
+    "updated": "2026-12-30T00:31:04.105Z",
+    "name": "Rope and Tape Lighting"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 7,
+  "fields": {
+    "created": "2026-12-30T00:31:14.419Z",
+    "updated": "2026-12-30T00:31:14.419Z",
+    "name": "Hazardous Location Lighting"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 8,
+  "fields": {
+    "created": "2026-12-30T00:31:22.065Z",
+    "updated": "2026-12-30T00:31:22.065Z",
+    "name": "Halogen Lamps"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 9,
+  "fields": {
+    "created": "2026-12-30T00:31:29.334Z",
+    "updated": "2026-12-30T00:31:29.334Z",
+    "name": "LED Lamps"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 10,
+  "fields": {
+    "created": "2026-12-30T00:31:36.250Z",
+    "updated": "2026-12-30T00:31:36.250Z",
+    "name": "Lighting Poles and Arms"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 11,
+  "fields": {
+    "created": "2026-12-30T00:31:42.883Z",
+    "updated": "2026-12-30T00:31:42.883Z",
+    "name": "Exit Sign Lighting"
+  }
+},
+{
+  "model": "catalog.category",
+  "pk": 12,
+  "fields": {
+    "created": "2026-12-30T00:31:53.389Z",
+    "updated": "2026-12-30T00:31:53.389Z",
+    "name": "Floodlights"
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 1,
+  "fields": {
+    "created": "2026-12-30T00:34:17.313Z",
+    "updated": "2026-12-30T00:34:17.313Z",
+    "name": "ABB Meter Socket Aluminum",
+    "description": "Socket; Meter; King Size; 1PH OH/UG; 600V; 100A; 4 Jaws; Screw Type Ring; Aluminum; 8.25 in. Width x 14.63 in. Height x 4.75 in. Depth; Insulated Neutral Provisions",
+    "price": "10.10",
+    "sku": "SKU-001",
+    "category": 1,
+    "tags": [
+      2,
+      1
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 2,
+  "fields": {
+    "created": "2026-12-30T00:35:21.971Z",
+    "updated": "2026-12-30T00:35:21.971Z",
+    "name": "ABB Transformer Rated Meter",
+    "description": "Socket, Transformer Rated: Socket Type - Transformer Rated Meter; Service - 3Ø UG; Amps - 20; Voltage - 600V AC; Jaws - 6; Ring Type - Ring Style; Mounting - Surface; Material - Steel; HxWxD - 19.00x12.00x5.38\"; Additional Information - Conductor Range: 14 - 10 AWG, Pre-wired Test switch Included.; Manufacturer Series - CT-SWL",
+    "price": "11.25",
+    "sku": "SKU-002",
+    "category": 1,
+    "tags": [
+      2,
+      1
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 3,
+  "fields": {
+    "created": "2026-12-30T00:36:41.244Z",
+    "updated": "2026-12-30T00:36:41.244Z",
+    "name": "Compact Power Transducer",
+    "description": "Power Transducer, Voltage 18 to 60 VAC/DC, CE/cURUs/CSA, CPTDIN Advanced Series",
+    "price": "12.36",
+    "sku": "SKU-003",
+    "category": 2,
+    "tags": [
+      3,
+      1,
+      7
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 4,
+  "fields": {
+    "created": "2026-12-30T00:37:42.296Z",
+    "updated": "2026-12-30T00:37:42.296Z",
+    "name": "Leviton Toggle Switch 3-way circuit",
+    "description": "3-Way Toggle Switch, Commercial Specification Grade, Framed, Canadian, 15 Amp, 120/277 Volt AC, Side Wire, Self-Grounding - White",
+    "price": "13.40",
+    "sku": "SKU-004",
+    "category": 3,
+    "tags": [
+      3,
+      4
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 5,
+  "fields": {
+    "created": "2026-12-30T00:38:50.299Z",
+    "updated": "2026-12-30T00:38:50.299Z",
+    "name": "Telemecanique XMLA Series Pressure Switch",
+    "description": "Telemecanique XMLA Series Pressure Switch, 10A, 500V, 0.25in. Port Size",
+    "price": "14.50",
+    "sku": "SKU-005",
+    "category": 4,
+    "tags": [
+      6,
+      5,
+      4
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 6,
+  "fields": {
+    "created": "2026-12-30T00:40:59.338Z",
+    "updated": "2026-12-30T00:41:43.956Z",
+    "name": "Downlight, Recessed LED Light",
+    "description": "Downlight, Recessed; Light Distribution: 110 Degrees; Lens: PMMA Diffuser; Dia x D: 4-13/16 x 1-3/16 in.; Lamp Type: LED; Lamp Included; Driver: Standard; 120 to 347V; 2700 to 5000K; 700 to 750 lm; 12W; CRI: 90; Dimmable; Housing: Aluminum; White",
+    "price": "15.75",
+    "sku": "SKU-006",
+    "category": 5,
+    "tags": [
+      12,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 7,
+  "fields": {
+    "created": "2026-12-30T00:42:37.649Z",
+    "updated": "2026-12-30T00:42:37.649Z",
+    "name": "LED Tape Light",
+    "description": "Flexible linear LED tape lights are ideal for cove lighting, under cabinet lighting backlighting. Every strip begins with a heavy-duty dual-core copper printed circuit board (PC Board), which is soldered with an array of chips and color options. Every strip has a strong 3M adhesive backing and can be cut to any size at marked interval points and rejoined by soldering.",
+    "price": "16.80",
+    "sku": "SKU-007",
+    "category": 6,
+    "tags": [
+      12,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 8,
+  "fields": {
+    "created": "2026-12-30T00:43:42.852Z",
+    "updated": "2026-12-30T00:43:42.852Z",
+    "name": "Explosion-proof Luminaire",
+    "description": "Luminaire; Explosion-proof; 75 w; LED; 10,800 lm; 5000K; 70-CRI; 120 to 277 VAC 50/60Hz, 125 to 300 VDC; Clear Polycarbonate Lens Globe; Copper-free Aluminum Guard; Gray, Epoxy Powder Coated Copper-free Cast Aluminum lights",
+    "price": "17.90",
+    "sku": "SKU-008",
+    "category": 7,
+    "tags": [
+      9,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 9,
+  "fields": {
+    "created": "2026-12-30T00:44:33.866Z",
+    "updated": "2026-12-30T00:44:33.866Z",
+    "name": "Glass Globe, Clear Glass - Series Fixtures",
+    "description": "Glass Globe, Clear Glass, Amber, light For VAKS/DVAKS/DVAKSX Series Fixtures",
+    "price": "18.95",
+    "sku": "SKU-009",
+    "category": 7,
+    "tags": [
+      9,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 10,
+  "fields": {
+    "created": "2026-12-30T00:45:27.121Z",
+    "updated": "2026-12-30T00:45:27.121Z",
+    "name": "Halogen Lamp, 360 deg",
+    "description": "Halogen Lamp, Beam Spread: 360 deg., Color Rendering Index: 100 CRI, Lamp Base Type: R7S Single Contact Recessed, Lamp Finish: Clear, Lamp Life: 2000 hr., Lamp Size: T3, Lumens: 1600 lm, Voltage: 120 V, Wattage: 100 W",
+    "price": "19.99",
+    "sku": "SKU-010",
+    "category": 8,
+    "tags": [
+      10,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 11,
+  "fields": {
+    "created": "2026-12-30T00:46:14.273Z",
+    "updated": "2026-12-30T00:46:14.273Z",
+    "name": "Halogen Lamp, 100 CRI",
+    "description": "Halogen Lamp, Color Rendering Index: 100 CRI, Color Temperature: 2950K, Lamp Base Type: BA15D Bayonet, Lamp Finish: Clear, Lamp Life: 1000 hr., Lamp Size: T12, Lumens: 1600 lm, Special Feature: Single End Tungsten, Voltage: 130 VAC, Wattage: 100 W",
+    "price": "100.15",
+    "sku": "SKU-011",
+    "category": 8,
+    "tags": [
+      10,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 12,
+  "fields": {
+    "created": "2026-12-30T00:47:16.206Z",
+    "updated": "2026-12-30T00:47:16.206Z",
+    "name": "LED Lamp, T8, G13 Base",
+    "description": "LED Lamp, T8, G13 Base, 5000K, 2160 lm, Non-Dimmable, 120 to 277 VAC, 18 W, 48 in.",
+    "price": "101.20",
+    "sku": "SKU-012",
+    "category": 9,
+    "tags": [
+      10,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 13,
+  "fields": {
+    "created": "2026-12-30T00:48:01.324Z",
+    "updated": "2026-12-30T00:48:01.324Z",
+    "name": "LED Lamp, 80 CRI",
+    "description": "LED Lamp, Color Rendering Index: 80 CRI, Color Temperature: 3000K, Lamp Base Type: E39 Mogul, Lamp Life: 50000 hr., LED Type: HID, Lumens: 16800 lm, Special Feature: Dimmable, Corn Cob, Voltage: 120 to 277 VAC, Wattage: 120 W, Additional_Details: Corncob",
+    "price": "102.25",
+    "sku": "SKU-013",
+    "category": 9,
+    "tags": [
+      10,
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 14,
+  "fields": {
+    "created": "2026-12-30T00:49:06.939Z",
+    "updated": "2026-12-30T00:49:06.939Z",
+    "name": "Explosion-Proof Flexible Coupling",
+    "description": "Light Pole Mounting Arms: Type - Explosion-Proof Flexible Coupling; Material - Brass; Luminaire Mounting - 2-Male Nipples (removable); Trade Size - 0.75\"; Length - Overall - 11\"; Length - Flexible - 4\" Flex L.; Application - Luminaire Support; Flexible Material - Bronze Braid, Brass Inner Core; Explosion Proof Certified - Yes; Manufacturer Series - EXJF",
+    "price": "103.45",
+    "sku": "SKU-014",
+    "category": 10,
+    "tags": [
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 15,
+  "fields": {
+    "created": "2026-12-30T00:50:05.901Z",
+    "updated": "2026-12-30T00:50:05.901Z",
+    "name": "Hinged Pole",
+    "description": "Hinged Pole, 30 ft. H Nominal Mtg, Galvanized",
+    "price": "104.50",
+    "sku": "SKU-015",
+    "category": 10,
+    "tags": [
+      8
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 16,
+  "fields": {
+    "created": "2026-12-30T00:50:51.838Z",
+    "updated": "2026-12-30T00:50:51.838Z",
+    "name": "Pole Anchor Bolt",
+    "description": "Bolt; Anchor; 2 Nuts; 2 Washers; Hot Dipped Galvanized Steel",
+    "price": "105.67",
+    "sku": "SKU-016",
+    "category": 10,
+    "tags": []
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 17,
+  "fields": {
+    "created": "2026-12-30T00:51:36.113Z",
+    "updated": "2026-12-30T00:51:36.113Z",
+    "name": "Exit Sign, Pictogram",
+    "description": "Emergency Exit Signs: Type - Exit Sign; Material - Steel; Lamp Type - LED; Mounting - Universal; Face - Single/Double; Housing Color - Factory White; Volts AC - 120-347 V; Batteries - Ni-Cad Battery; Additional Information - Volts DC: 6-24V, Pictogram Exit Signs, 7.36 in. H x 13.34 in. W x 2.08 in. D; Manufacturer Series - LS",
+    "price": "106.73",
+    "sku": "SKU-017",
+    "category": 11,
+    "tags": [
+      8,
+      11
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 18,
+  "fields": {
+    "created": "2026-12-30T00:52:33.712Z",
+    "updated": "2026-12-30T00:52:33.712Z",
+    "name": "Exit Sign, Self-Powered",
+    "description": "Emergency Exit Signs: Type - Exit Sign, Self-Powered; Grade/Application - Commercial; Material - Thermoplastic; Lamp Type - LED; Mounting - Surface, Universal; Face - Stencil, Single/Double; Letter Color - Red; Plate Color - White; Housing Color - White; Volts AC - 120-347V; Batteries - Ni-Cad Battery; Manufacturer Series - Grande",
+    "price": "107.80",
+    "sku": "SKU-018",
+    "category": 11,
+    "tags": [
+      8,
+      11
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 19,
+  "fields": {
+    "created": "2026-12-30T00:53:17.606Z",
+    "updated": "2026-12-30T00:53:17.606Z",
+    "name": "Exit Sign, LED Lamp",
+    "description": "Sign; Exit; With (3) Pictogram Legends; LED Lamp; 120/277/347 VAC; Universal Mount; Single/Double Face; Commercial; Thermoplastic; Off-White Housing; NiCd",
+    "price": "108.95",
+    "sku": "SKU-019",
+    "category": 11,
+    "tags": [
+      8,
+      11
+    ]
+  }
+},
+{
+  "model": "catalog.product",
+  "pk": 20,
+  "fields": {
+    "created": "2026-12-30T00:54:09.468Z",
+    "updated": "2026-12-30T00:54:09.468Z",
+    "name": "LIGHT ONLY, ROVER FLOOD",
+    "description": "Floodlight; 18 VDC; LED Lamp; Dimensions: LxW: 8-3/4 x 6-1/4 in.; 1500 lm High, 780 lm Low; EMT and Handle Hanger Mount",
+    "price": "109.99",
+    "sku": "SKU-020",
+    "category": 12,
+    "tags": [
+      8
+    ]
+  }
+}
+]
